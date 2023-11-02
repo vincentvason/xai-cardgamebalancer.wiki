@@ -1,0 +1,1 @@
+Please visit readme.md for project's repristory and manual.
