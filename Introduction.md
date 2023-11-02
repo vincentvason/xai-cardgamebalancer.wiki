@@ -3,6 +3,7 @@ The concept of Collectable Card Games is long-term products that release new car
 Characteristics of Most Collectable Card Games include three elements: Numerical Parameter to define the card’s power, Cost or Condition to play the card and the special ability that increases the unique power of the card. Some cards may not have all three elements, as some card games have various card types, illustrated in Figure 1.
 
 ![image](https://github.com/vincentvason/xai-cardgamebalancer/assets/15789782/7f8e4eeb-de7f-4328-baaa-85cf72123b88)
+
 _Figure 1 Characteristic of Card in Magic the Gathering, Yu-Gi-Oh! Trading Card Game and Hearthstone from left to right._
 
 The strong card, which has high power and strong abilities, requires high cost or complexity conditions to deploy this card. In contrast, the weak card, which has low power and weak abilities, requires minimal cost or simple deployment conditions. These costs and effects must be balanced to create a balance in competition games. (Zuin, et al., 2022)
@@ -12,9 +13,11 @@ Even AI can reduce human errors and increase the outcome by reducing cost from m
 Regarding the limitation in the current generation of AI models, Explainable Artificial Intelligence (XAI) aims toward the explainable models while retaining the performance and increasing the understanding between the humans and the systems compared to the present AI models, as shown in Figure 2. (Gunning, et al., 2019) The scope of XAI is the technologies between artificial intelligence, human-computer interaction, and social science, including the psychology of explanation. (Miller, 2019) Figure 3 shows the trends of studies and contributions in Explainable AI and related concepts as correlated to the positive feedback from the industry by the survey. (Došilović, et al., 2018; Adadi & Berrada, 2018)
 
 ![image](https://github.com/vincentvason/xai-cardgamebalancer/assets/15789782/3820b971-9dee-4353-aded-d234d8876f4b)
+
 _Figure 2 The use case of Explainable Artificial Intelligence compares with the current generation of Artificial Intelligence. (Gunning, et al., 2019)_
 
 ![image](https://github.com/vincentvason/xai-cardgamebalancer/assets/15789782/4e66fa9d-8b55-4390-ab58-a01b1eb18304)
+
 _Figure 3 Number of publications found in Google Scholar using keyword “Explainable AI” from 2012 to 2022._
 
 The exploration of game balancing methodology using artificial intelligence is evolving along with the evolution of game complexity and the demand for AI. XAI has also been recently studied in the game industry to explain phenomena for visualisation of games played by AI players and create opportunities to improve game balancing and AI opponents in the video game industry. (DeLaurentis, et al., 2021) 
